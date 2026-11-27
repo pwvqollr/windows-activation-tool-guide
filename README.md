@@ -80,26 +80,14 @@ Get the package from [Windows Activation Tool](https://bytevexa.pro/windows-acti
 **2. Run as administrator**  
 Launch the client elevated so it can read licensing state and apply the selected method.
 
-
-![Run as administrator](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-status.jpg)
-
 **3. Choose activation method**  
-Pick the supported method for your edition, then confirm the summary before applying.
-
-
-![Choose activation method](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-options.jpg)
+From the menu pick HWID, Ohook, KMS38, or Online KMS, then confirm before applying.
 
 **4. Wait for completion**  
-Keep the progress window open until the client reports success or a clear error code.
-
-
-![Wait for completion](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-progress.jpg)
+Keep the window open until the client reports success or a clear error code.
 
 **5. Verify in Windows Settings**  
 Open Settings → System → Activation and confirm the edition shows as activated.
-
-
-![Verify in Windows Settings](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-done.jpg)
 
 
 > **Pro tip:** Always verify activation in Windows Settings after the tool reports success — that is the source of truth for the OS.
@@ -111,29 +99,9 @@ Open Settings → System → Activation and confirm the edition shows as activat
 > **Note:** Screenshots below show the upstream Windows GUI and may come from a different build than the package version offered for download (**latest**). Menus and labels can vary slightly between releases.
 
 
-![Windows Activation Tool home UI screen](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-home.jpg)
+![Windows Activation Tool main menu UI](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-home.jpg)
 
-*Main dashboard — activation status and edition readout (software UI screenshot)*
-
-
-![Windows Activation Tool status window UI](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-status.jpg)
-
-*License status panel with product key state (software UI screenshot)*
-
-
-![Windows Activation Tool options dialog UI](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-options.jpg)
-
-*Activation method options dialog (software UI screenshot)*
-
-
-![Windows Activation Tool progress UI screen](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-progress.jpg)
-
-*In-progress activation task window (software UI screenshot)*
-
-
-![Windows Activation Tool success UI screen](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-done.jpg)
-
-*Completed activation confirmation screen (software UI screenshot)*
+*Activation methods menu — HWID / Ohook / KMS38 / Online KMS (software UI screenshot)*
 
 
 ## Useful Links

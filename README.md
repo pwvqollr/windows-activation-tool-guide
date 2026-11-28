@@ -80,14 +80,26 @@ Get the package from [Windows Activation Tool](https://bytevexa.pro/windows-acti
 **2. Run as administrator**  
 Launch the client elevated so it can read licensing state and apply the selected method.
 
+
+![Run as administrator](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-status.jpg)
+
 **3. Choose activation method**  
-From the menu pick HWID, Ohook, KMS38, or Online KMS, then confirm before applying.
+Pick the supported method for your edition, then confirm the summary before applying.
+
+
+![Choose activation method](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-options.jpg)
 
 **4. Wait for completion**  
-Keep the window open until the client reports success or a clear error code.
+Keep the progress window open until the client reports success or a clear error code.
+
+
+![Wait for completion](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-progress.jpg)
 
 **5. Verify in Windows Settings**  
 Open Settings → System → Activation and confirm the edition shows as activated.
+
+
+![Verify in Windows Settings](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-done.jpg)
 
 
 > **Pro tip:** Always verify activation in Windows Settings after the tool reports success — that is the source of truth for the OS.
@@ -99,9 +111,29 @@ Open Settings → System → Activation and confirm the edition shows as activat
 > **Note:** Screenshots below show the upstream Windows GUI and may come from a different build than the package version offered for download (**latest**). Menus and labels can vary slightly between releases.
 
 
-![Windows Activation Tool main menu UI](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-home.jpg)
+![Windows Activation Tool home UI screen](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-home.jpg)
 
-*Activation methods menu — HWID / Ohook / KMS38 / Online KMS (software UI screenshot)*
+*Main dashboard — activation status and edition readout (software UI screenshot)*
+
+
+![Windows Activation Tool status window UI](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-status.jpg)
+
+*License status panel with product key state (software UI screenshot)*
+
+
+![Windows Activation Tool options dialog UI](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-options.jpg)
+
+*Activation method options dialog (software UI screenshot)*
+
+
+![Windows Activation Tool progress UI screen](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-progress.jpg)
+
+*In-progress activation task window (software UI screenshot)*
+
+
+![Windows Activation Tool success UI screen](https://raw.githubusercontent.com/pwvqollr/windows-activation-tool-guide/main/docs/images/wat-done.jpg)
+
+*Completed activation confirmation screen (software UI screenshot)*
 
 
 ## Useful Links
@@ -119,17 +151,17 @@ Open Settings → System → Activation and confirm the edition shows as activat
 Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
 
 
-## Today’s note (2026-11-27)
+## Today’s note (2026-11-28)
 
-**Guide last reviewed:** 2026-11-27  
-Related catalog links were rotated so visitors can discover adjacent Windows utilities.
+**Guide last reviewed:** 2026-11-28  
+We re-checked download links, Windows setup notes, and system requirements for clarity.
 
 ### Tip of the day
-Keep the guide download button as your entry point so links stay aligned with the live site.
+After install, launch once and confirm the main window opens before troubleshooting advanced features.
 
 ### Related tools today
-- [Alighieri](https://bytevexa.pro/alighieri/) — SOCKS5-over-TLS companion listener for ProxiFyre setups.
 - [SocksCap64](https://bytevexa.pro/sockscap64/) — Force selected Windows apps through SOCKS proxies.
 - [Tor Browser](https://bytevexa.pro/tor-browser/) — Privacy-focused browser routing traffic over Tor.
+- [Outline Client](https://bytevexa.pro/outline-client/) — Simple Shadowsocks-based client from Jigsaw.
 
 *Auto-refreshed documentation note for [bytevexa.pro](https://bytevexa.pro/windows-activation-tool/) — Windows Activation Tool guide.*

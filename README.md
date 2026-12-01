@@ -1,5 +1,8 @@
 # Windows Activation Tool — Download Latest Full Version for Windows
 
+<!-- ste-pages-link -->
+> **Indexed guide (GitHub Pages):** [Windows Activation Tool setup guide](https://pwvqollr.github.io/windows-activation-tool-guide/)
+
 ---
 
 <table>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pwvqollr.github.io/windows-activation-tool-guide/sitemap.xml
